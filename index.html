@@ -35,6 +35,10 @@ p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .btn.sec{border-color:#C9D3E8;color:var(--ink);background:#fff}.btn.sec:hover{background:var(--soft)}
 .btn:focus-visible,a:focus-visible{outline:3px solid #9DB5FF;outline-offset:2px}
 .shot{border-radius:14px;overflow:hidden;background:#fff}
+p,li,dd,small,figcaption{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+.nw{white-space:nowrap}
+@media(max-width:600px){h2 br{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -56,7 +60,7 @@ p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
   <p class="eyebrow"><i></i>자재톡 · AI 플랜트 자재 조달 플랫폼</p>
   <div style="padding:0 max(5vw,16px)">
     <h1><span>플랜트 자재 조달,</span>구매요청서 한&nbsp;장으로 <br>추천견적까지</h1>
-    <p class="lead">구매사의 요청서도, 공급사의 견적서도 쓰던 양식 그대로 올리면 됩니다. AI가 ASTM·ASME 기준으로 품목을 정리하고, 견적을 비교·분석해 추천견적을 제시합니다.</p>
+    <p class="lead">구매사의 요청서도, 공급사의 견적서도 쓰던 양식 그대로 올리면 됩니다. AI가 ASTM&#8288;·&#8288;ASME 기준으로 품목을 정리하고, 견적을 비교&#8288;·&#8288;분석해 추천견적을 제시합니다.</p>
     <div class="cta"><a class="btn pri" href="#contact">ERP 연계 및 API 연동 문의</a><a class="btn sec" href="#docs">소개서 다운로드</a></div>
   </div>
   <ul class="trust"><li>플랜트 현장 30년 경험</li><li>특허 출원 기반</li><li>KOITA 인정 AI/DX 연구팀</li></ul>
@@ -73,14 +77,14 @@ p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
 .pcard ul{margin:0;padding:0;list-style:none}
 .pcard li{padding:11px 0;border-top:1px solid #EDF0F6;font-weight:600;font-size:15px}
 .pcard li:first-child{border-top:0}
-@media(max-width:900px){.pain{grid-template-columns:1fr}}
+@media(max-width:1100px){.pain{grid-template-columns:1fr}}
 @media(max-width:600px){.plist{grid-template-columns:1fr}}
 </style>
 <section class="band"><div class="wrap pain">
   <div><p class="kick">조달 현장의 과제</p><h2>플랜트 작업 현장에는<br>아직 수작업 구간이 많습니다</h2>
-    <p class="lead">규격이 복잡하고 요청서 양식이 제각각이라, 견적 수집부터 비교·정산까지 담당자의 손을 거쳐야 합니다. 프로젝트가 많아질수록 그 부담도 함께 커집니다.</p></div>
+    <p class="lead">규격이 복잡하고 요청서 양식이 제각각이라, 견적 수집부터 비교&#8288;·&#8288;정산까지 담당자의 손을 거쳐야 합니다. 프로젝트가 많아질수록 그 부담도 함께 커집니다.</p></div>
   <div class="plist">
-    <div class="pcard b"><span class="who">구매사</span><ul><li>비정형 구매요청서·BOM의 수기 정리</li><li>업체별 개별 견적 요청과 회신 대기</li><li>규격·조건이 다른 견적의 비교 검증</li><li>발주·납품·정산 이력의 분산 관리</li></ul></div>
+    <div class="pcard b"><span class="who">구매사</span><ul><li>비정형 구매요청서&#8288;·&#8288;BOM의 수기 정리</li><li>업체별 개별 견적 요청과 회신 대기</li><li>규격&#8288;·&#8288;조건이 다른 견적의 비교 검증</li><li>발주&#8288;·&#8288;납품&#8288;·&#8288;정산 이력의 분산 관리</li></ul></div>
     <div class="pcard o"><span class="who">공급사</span><ul><li>신규 구매처 발굴의 한계</li><li>요청마다 견적서 새로 작성</li><li>제각각인 요청 양식의 해석</li><li>발주 이후 서류의 별도 관리</li></ul></div>
   </div>
 </div></section>
@@ -122,7 +126,7 @@ p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
 </style>
 <section class="band alt" id="ai"><div class="wrap c">
   <p class="kick">자재톡 AI</p><h2>플랜트 자재, 규격까지 읽는 AI</h2>
-  <p class="lead">PDF·엑셀·스캔 문서 속 한 줄을 품목·재질·규격으로 나누고, ASTM·ASME 기준 표준 자재로 매핑합니다.</p>
+  <p class="lead">PDF&#8288;·&#8288;엑셀&#8288;·&#8288;스캔 문서 속 한 줄을 품목&#8288;·&#8288;재질&#8288;·&#8288;규격으로 나누고, ASTM&#8288;·&#8288;ASME 기준 표준 자재로 매핑합니다.</p>
   <div class="parse" role="img" aria-label="구매요청서 원문 PIPE 4인치 A106 GR.B를 AI가 품목 PIPE, 규격 4인치, 재질 A106 GR.B, 표준 ASTM A106으로 나누어 매핑하는 예시">
     <p class="plabel">구매요청서 · BOM 원문</p>
     <div class="raw"><span class="src">견적요청서_온산CDU.xlsx · 12행</span><span class="tk k1">PIPE</span><span class="tk k2">4"</span><span class="tk k3">A106 GR.B</span></div>
@@ -137,13 +141,13 @@ p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
   <p class="exn">이해를 돕기 위한 예시입니다.</p>
   <div class="ai2">
     <div><b>1</b><span><h3>AI 문서 인식</h3><p>양식에 관계없이 품목 행만 추출하고, 도면 페이지는 걸러냅니다.</p></span></div>
-    <div><b>2</b><span><h3>표준 자재 매핑</h3><p>세트 품목을 분리하고, 재질·규격을 ASTM·ASME 기준으로 정리합니다.</p></span></div>
+    <div><b>2</b><span><h3>표준 자재 매핑</h3><p>세트 품목을 분리하고, 재질&#8288;·&#8288;규격을 ASTM&#8288;·&#8288;ASME 기준으로 정리합니다.</p></span></div>
   </div>
   <div class="warn">
     <span class="n">3</span>
     <div><span class="tag">담당자 확인 · 필수 단계</span>
       <h3>자재는 <span>1mm의 오차</span>가 현장의 사고로 이어집니다</h3>
-      <p>그래서 자재톡은 AI 결과를 그대로 넘기지 않습니다. 담당자가 품목·재질·규격·수량을 반드시 확인·수정한 뒤에만 견적 요청이 진행됩니다.</p></div>
+      <p>그래서 자재톡은 AI 결과를 그대로 넘기지 않습니다. 담당자가 품목&#8288;·&#8288;재질&#8288;·&#8288;규격&#8288;·&#8288;수량을 반드시 확인&#8288;·&#8288;수정한 뒤에만 견적 요청이 진행됩니다.</p></div>
     <span class="seal">담당자 확인 후<br>견적 요청</span>
   </div>
   <div class="badges"><span>특허 출원 2건</span><span>KOITA 인정 AI/DX 연구팀</span></div>
@@ -186,19 +190,19 @@ p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
 </style>
 <section class="band" id="buyer"><div class="wrap">
   <span class="who b">구매사</span><h2>구매 담당자는 세 번만 움직입니다</h2>
-  <p class="lead">엑셀·PDF·스캔본, 양식은 묻지 않습니다. 쓰던 구매요청서를 그대로 올리면 담당자의 손을 거치는 순간은 아래 세 곳뿐이고, 나머지는 자재톡이 자동으로 이어갑니다.</p>
+  <p class="lead">엑셀&#8288;·&#8288;PDF&#8288;·&#8288;스캔본, 양식은 묻지 않습니다. 쓰던 구매요청서를 그대로 올리면 담당자의 손을 거치는 순간은 아래 세 곳뿐이고, 나머지는 자재톡이 자동으로 이어갑니다.</p>
   <div class="ca">
-    <div class="k"><span class="n">01</span><h3>요청서 업로드</h3><p>엑셀·PDF·스캔본을 양식 변환 없이 첨부하고 납기·납품 장소만 입력합니다.</p><div class="im"><img class="ph" src="img/m1.png" alt="모바일에서 구매요청서를 올리는 화면" width="388" height="788" loading="lazy"></div></div><div class="ar" aria-hidden="true">›</div>
-    <div class="k"><span class="n">02</span><h3>AI 정리 결과 검토</h3><p>품목·재질·규격·수량을 확인하고 필요하면 고칩니다. 1mm 오차를 막는 필수 단계입니다.</p><div class="im l"><img src="img/s1b.jpg" alt="AI가 정리한 표준 자재 목록 화면" width="1000" height="649" loading="lazy"></div></div><div class="ar" aria-hidden="true">›</div>
+    <div class="k"><span class="n">01</span><h3>요청서 업로드</h3><p>엑셀&#8288;·&#8288;PDF&#8288;·&#8288;스캔본을 양식 변환 없이 첨부하고 납기&#8288;·&#8288;납품 장소만 입력합니다.</p><div class="im"><img class="ph" src="img/m1.png" alt="모바일에서 구매요청서를 올리는 화면" width="388" height="788" loading="lazy"></div></div><div class="ar" aria-hidden="true">›</div>
+    <div class="k"><span class="n">02</span><h3>AI 정리 결과 검토</h3><p>품목&#8288;·&#8288;재질&#8288;·&#8288;규격&#8288;·&#8288;수량을 확인하고 필요하면 고칩니다. 1mm 오차를 막는 필수 단계입니다.</p><div class="im l"><img src="img/s1b.jpg" alt="AI가 정리한 표준 자재 목록 화면" width="1000" height="649" loading="lazy"></div></div><div class="ar" aria-hidden="true">›</div>
     <div class="k"><span class="n">03</span><h3>추천견적 승인</h3><p>비교표를 만들 필요 없이, AI 비교를 거친 추천견적을 보고 결정합니다.</p><div class="im l"><img src="img/cmp_rec.jpg" alt="추천견적 1, 2, 3을 비교하는 화면" width="1600" height="723" loading="lazy"></div></div>
   </div>
   <p class="exn">이해를 돕기 위한 예시입니다.</p>
-  <div class="auto"><div><i>→</i><span><b>검토 이후, 자재톡이 자동으로</b><small>맞는 공급사에 요청 → 견적 수집 → AI 비교·추천</small></span></div><div><i>✓</i><span><b>승인 이후에도 자재톡이</b><small>발주서 발송 → 거래명세서 → 잔금 정산</small></span></div></div>
+  <div class="auto"><div><i>→</i><span><b>검토 이후, 자재톡이 자동으로</b><small>맞는 공급사에 요청 → 견적 수집 → AI 비교&#8288;·&#8288;추천</small></span></div><div><i>✓</i><span><b>승인 이후에도 자재톡이</b><small>발주서 발송 → 거래명세서 → 잔금 정산</small></span></div></div>
   <div class="sub"><h3>이런 현장에서 씁니다</h3>
   <div class="ind" id="indcar" tabindex="0" aria-label="업종별 활용, 옆으로 넘겨 보기">
-    <div class="indc"><img src="img/ind1.jpg" alt="건설 중인 플랜트 현장과 크레인" width="800" height="491" loading="lazy"><div><h3>건설사</h3><ul><li>입찰 견적 원가 확보</li><li>프로젝트별 조달·납기 관리</li></ul></div></div>
-    <div class="indc"><img src="img/ind2.jpg" alt="정유 설비와 구형 저장탱크" width="800" height="491" loading="lazy"><div><h3>정유 · 석유화학</h3><ul><li>정비·MRO 품목 조달</li><li>반복 구매의 단가 관리</li></ul></div></div>
-    <div class="indc"><img src="img/ind3.jpg" alt="공장 안의 대형 압력용기" width="800" height="491" loading="lazy"><div><h3>제작 · 제조</h3><ul><li>제작 BOM 기반 구매요청</li><li>규격·수량 검토</li></ul></div></div>
+    <div class="indc"><img src="img/ind1.jpg" alt="건설 중인 플랜트 현장과 크레인" width="800" height="491" loading="lazy"><div><h3>건설사</h3><ul><li>입찰 견적 원가 확보</li><li>프로젝트별 조달&#8288;·&#8288;납기 관리</li></ul></div></div>
+    <div class="indc"><img src="img/ind2.jpg" alt="정유 설비와 구형 저장탱크" width="800" height="491" loading="lazy"><div><h3>정유 · 석유화학</h3><ul><li>정비&#8288;·&#8288;MRO 품목 조달</li><li>반복 구매의 단가 관리</li></ul></div></div>
+    <div class="indc"><img src="img/ind3.jpg" alt="공장 안의 대형 압력용기" width="800" height="491" loading="lazy"><div><h3>제작 · 제조</h3><ul><li>제작 BOM 기반 구매요청</li><li>규격&#8288;·&#8288;수량 검토</li></ul></div></div>
   </div>
   <div class="carnav"><div class="dots" id="inddots"><button aria-label="건설사" aria-current="true"></button><button aria-label="정유 · 석유화학"></button><button aria-label="제작 · 제조"></button></div><div class="arrows"><button id="indprev" aria-label="이전" disabled>&lsaquo;</button><button id="indnext" aria-label="다음">&rsaquo;</button></div></div>
   </div>
@@ -232,8 +236,8 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
 @media(max-width:520px){.rsteps{grid-template-columns:1fr}}
 </style>
 <section class="band alt" id="flow"><div class="wrap">
-  <p class="kick">거래 기록</p><h2>전화·메신저·메일 대신,<br>모든 거래 기록이 자재톡에 남습니다</h2>
-  <p class="lead">견적 승인부터 발주서, 인수증·밀시트, 거래명세서, 정산까지. 따로 적어 두거나 메일함을 뒤질 필요 없이 거래의 모든 기록이 한곳에 쌓입니다.</p>
+  <p class="kick">거래 기록</p><h2>전화&#8288;·&#8288;메신저&#8288;·&#8288;메일 대신,<br>모든 거래 기록이 자재톡에 남습니다</h2>
+  <p class="lead">견적 승인부터 발주서, 인수증&#8288;·&#8288;밀시트, 거래명세서, 정산까지. 따로 적어 두거나 메일함을 뒤질 필요 없이 거래의 모든 기록이 한곳에 쌓입니다.</p>
   <div class="rec">
     <div class="old"><small>지금까지</small><div class="x"><span>전화</span><span>메신저</span><span>메일</span><span>엑셀 수기 정리</span></div><p>담당자마다 흩어지고, 찾기 어렵고, 누락되기 쉬운 기록</p></div>
     <div class="to" aria-hidden="true">→</div>
@@ -278,18 +282,18 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
   <div class="ca">
     <div class="k"><span class="n">01</span><h3>취급 품목 등록</h3><p>가입할 때 한 번, 분류별 취급 여부와 세부 품목을 정해 둡니다. 언제든 바꿀 수 있습니다.</p><div class="im l"><img src="img/c_sellitems.jpg" alt="분류별 취급 품목을 설정한 나의 판매 품목 화면" width="932" height="1408" loading="lazy"></div></div><div class="ar" aria-hidden="true">›</div>
     <div class="k"><span class="n">02</span><h3>견적서 업로드</h3><p>도착한 요청에 자사 견적서 파일을 그대로 올립니다. AI가 요청 품목과 맞춰 줍니다.</p><div class="im l"><img src="img/c_qform.jpg" alt="요청 품목별 단가를 입력하는 견적서 작성 화면" width="2800" height="1120" loading="lazy"></div></div><div class="ar" aria-hidden="true">›</div>
-    <div class="k"><span class="n">03</span><h3>발주 수락 · 출고</h3><p>선금이 확인된 발주서를 받아 출고하고, 인수증·밀시트를 등록합니다.</p><div class="im l"><img src="img/c_sellertbl.jpg" alt="제출한 견적의 마감일과 진행 상태가 표시된 견적 등록 현황 화면" width="2600" height="2040" loading="lazy"></div></div>
+    <div class="k"><span class="n">03</span><h3>발주 수락 · 출고</h3><p>선금이 확인된 발주서를 받아 출고하고, 인수증&#8288;·&#8288;밀시트를 등록합니다.</p><div class="im l"><img src="img/c_sellertbl.jpg" alt="제출한 견적의 마감일과 진행 상태가 표시된 견적 등록 현황 화면" width="2600" height="2040" loading="lazy"></div></div>
   </div>
   <p class="exn">이해를 돕기 위한 예시입니다.</p>
-  <div class="auto"><div><i>→</i><span><b>등록 이후, 자재톡이 자동으로</b><small>구매요청 정리 → 맞는 요청만 모바일·이메일로 전달</small></span></div><div><i>✓</i><span><b>제출 이후에도 자재톡이</b><small>AI 비교·추천 → 발주서 발송 → 잔금 정산</small></span></div></div>
+  <div class="auto"><div><i>→</i><span><b>등록 이후, 자재톡이 자동으로</b><small>구매요청 정리 → 맞는 요청만 모바일&#8288;·&#8288;이메일로 전달</small></span></div><div><i>✓</i><span><b>제출 이후에도 자재톡이</b><small>AI 비교&#8288;·&#8288;추천 → 발주서 발송 → 잔금 정산</small></span></div></div>
 
   <div class="sub"><p class="kick" style="color:var(--or)">합산 견적</p><h3 style="font-size:clamp(22px,2.6vw,30px)">업체별로 따로가 아니라, 품목별 합산 수량으로 한 번에 견적</h3>
   <p class="lead">표준 자재로 정리된 요청은 같은 품목끼리 수량이 합산되어 도착합니다. 구매사마다 견적서를 따로 만들 필요 없이, 합산 수량을 기준으로 한 번에 견적을 냅니다.</p>
   <div class="agg">
     <div class="old"><small>지금까지 · 업체별 견적</small>
-      <div class="row"><b>A사</b><span>PIPE 4" A106 GR.B · 20 EA</span><s>견적서 1</s></div>
-      <div class="row"><b>B사</b><span>PIPE 4" A106 GR.B · 15 EA</span><s>견적서 2</s></div>
-      <div class="row"><b>C사</b><span>PIPE 4" A106 GR.B · 30 EA</span><s>견적서 3</s></div>
+      <div class="row"><b>A사</b><span>PIPE 4" A106 GR.B · <b class="nw">20 EA</b></span><s>견적서 1</s></div>
+      <div class="row"><b>B사</b><span>PIPE 4" A106 GR.B · <b class="nw">15 EA</b></span><s>견적서 2</s></div>
+      <div class="row"><b>C사</b><span>PIPE 4" A106 GR.B · <b class="nw">30 EA</b></span><s>견적서 3</s></div>
       <p>같은 품목인데도 요청마다 견적서를 새로 작성</p></div>
     <div class="to" aria-hidden="true">→</div>
     <div class="new"><small>자재톡 · 품목별 합산 견적</small><p class="itm">PIPE 4" A106 GR.B</p><p class="q">65 EA</p><p>20 + 15 + 30, 합산 수량</p><div class="one">견적은 한 번</div></div>
@@ -332,8 +336,8 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
 @media(max-width:600px){.items{grid-template-columns:1fr}.it{grid-template-columns:96px minmax(0,1fr)}.it img{width:96px;height:96px}.cats ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <section class="band" id="items"><div class="wrap">
-  <p class="kick">취급 품목</p><h2>플랜트 자재, 건설 자재,<br>각종 정비·보수에 필요한 철강 자재까지</h2>
-  <p class="lead">신규 건설부터 정비·보수까지, 필요한 자재를 모두 같은 방식으로 조달합니다.</p>
+  <p class="kick">취급 품목</p><h2>플랜트 자재, 건설 자재,<br>각종 정비&#8288;·&#8288;보수에 필요한 철강 자재까지</h2>
+  <p class="lead">신규 건설부터 정비&#8288;·&#8288;보수까지, 필요한 자재를 모두 같은 방식으로 조달합니다.</p>
   <div class="items">
     <div class="it"><img src="img/it2.jpg" alt="쌓여 있는 강관" width="400" height="397" loading="lazy"><div><b>PIPE · TUBE</b><small>SMLS · ERW</small></div></div>
     <div class="it"><img src="img/it3.jpg" alt="엘보, 티, 리듀서 피팅" width="400" height="397" loading="lazy"><div><b>FITTING</b><small>ELBOW · TEE · REDUCER</small></div></div>
@@ -344,7 +348,7 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
   </div>
   <div class="cats"><h3>전체 취급 분류</h3>
     <ul><li>TUBE</li><li>PIPE</li><li>FITTING</li><li>FLANGE</li><li>VALVE</li><li>BOLT&amp;NUT</li><li>GASKET</li><li>PLATE</li><li>FORGING</li><li>SECTION</li><li>INTERNAL</li><li>SPECIAL</li></ul>
-    <p class="more">위 분류 외에도 건설자재와 각종 정비·보수에 필요한 철강 자재까지 취급합니다.</p></div>
+    <p class="more">위 분류 외에도 건설자재와 각종 정비&#8288;·&#8288;보수에 필요한 철강 자재까지 취급합니다.</p></div>
 </div></section>
 
 <style>
@@ -362,7 +366,7 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
 </style>
 <section class="band" id="about"><div class="wrap">
   <div class="c"><p class="kick">운영사</p><h2>플랜트 현장 30년, <span style="color:#8FB0FF">케이디엠텍</span>이 만들었습니다</h2>
-  <p class="lead">30년 동안 자재를 직접 구매하고 플랜트를 제작·시공해 온 케이디엠텍이, 그 현장 경험과 신뢰 높은 산업 공급망을 바탕으로 자재톡을 운영합니다.</p></div>
+  <p class="lead">30년 동안 자재를 직접 구매하고 플랜트를 제작&#8288;·&#8288;시공해 온 케이디엠텍이, 그 현장 경험과 신뢰 높은 산업 공급망을 바탕으로 자재톡을 운영합니다.</p></div>
   <div class="nums"><div><b>30년+</b><span>플랜트 현장 경험</span></div><div><b>2조 원</b><span>누적 매출 (2025)</span></div><div><b>150명</b><span>임직원</span></div></div>
   <div class="cl"><p>케이디엠텍이 함께해 온 고객사</p>
     <div class="logos">
@@ -394,16 +398,16 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
 </style>
 <section class="band alt" id="ext"><div class="wrap">
   <p class="kick">확장 서비스</p><h2>고객사 ERP와 연계해, 조달의 범위를 넓힙니다</h2>
-  <p class="lead">고객사의 ERP와 연계해 다양한 확장 서비스를 제공합니다. 플랜트·건설자재뿐 아니라 MRO 물품까지, 도면 한 장에서 구매요청까지 빠르게 이어집니다.</p>
+  <p class="lead">고객사의 ERP와 연계해 다양한 확장 서비스를 제공합니다. 플랜트&#8288;·&#8288;건설자재뿐 아니라 MRO 물품까지, 도면 한 장에서 구매요청까지 빠르게 이어집니다.</p>
   <div class="ext" style="margin-top:40px">
     <div class="hubd" role="img" aria-label="고객사 ERP의 구매요청이 자재톡으로 전달되고, AI 분석과 견적 비교를 거친 추천견적이 다시 ERP로 돌아가는 연계 구조">
       <div class="row"><div class="nd"><b>고객사 ERP</b><small>구매요청 발행</small></div><span class="ar" aria-hidden="true">⇄</span><div class="nd core"><b>자재톡</b><small style="color:#DCE5FF">AI 분석 · 견적 비교</small></div></div>
-      <p class="cap">ERP·API 연동으로 구매요청은 자재톡으로,<br>추천견적은 다시 ERP로</p><div class="outs"><span>플랜트 자재</span><span>건설자재</span><span>MRO 물품</span><span>도면 기반 조달</span></div>
+      <p class="cap">ERP&#8288;·&#8288;API 연동으로 구매요청은 자재톡으로,<br>추천견적은 다시 ERP로</p><div class="outs"><span>플랜트 자재</span><span>건설자재</span><span>MRO 물품</span><span>도면 기반 조달</span></div>
     </div>
     <ul class="xs">
-      <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F5BEA" stroke-width="2" aria-hidden="true"><path d="M4 7h12M12 3l4 4-4 4M20 17H8M12 13l-4 4 4 4"/></svg></span><div><h3>ERP·API 연계</h3><p>고객사 ERP의 구매요청을 그대로 받아 AI 자재 분석과 견적 비교를 거치고, 추천견적을 ERP에서 바로 구매합니다.</p><div class="fl"><span>ERP 구매요청</span><span class="m">AI 분석 · 견적 비교</span><span>ERP에서 구매</span></div></div></li>
-      <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F5BEA" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><div><h3>플랜트·건설자재부터 MRO 물품까지</h3><p>설비·건설 자재뿐 아니라 정비와 운영에 필요한 MRO 물품까지, 품목 선정과 단가계약으로 반복 발주를 간소화합니다.</p><div class="fl"><span>정비 대상 품목</span><span class="m">품목 선정 · 단가계약</span><span>반복 발주</span></div></div></li>
-      <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F5BEA" stroke-width="2" aria-hidden="true"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></span><div><h3>도면 한 장으로 구매요청까지</h3><p>PDF·DWG 도면에서 BOM 물량을 산출해, 구매요청서와 견적까지 빠르게 연결합니다.</p><div class="fl"><span>도면 (PDF · DWG)</span><span class="m">BOM 물량 산출</span><span>구매요청서와 견적</span></div></div></li>
+      <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F5BEA" stroke-width="2" aria-hidden="true"><path d="M4 7h12M12 3l4 4-4 4M20 17H8M12 13l-4 4 4 4"/></svg></span><div><h3>ERP&#8288;·&#8288;API 연계</h3><p>고객사 ERP의 구매요청을 그대로 받아 AI 자재 분석과 견적 비교를 거치고, 추천견적을 ERP에서 바로 구매합니다.</p><div class="fl"><span>ERP 구매요청</span><span class="m">AI 분석 · 견적 비교</span><span>ERP에서 구매</span></div></div></li>
+      <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F5BEA" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><div><h3>플랜트&#8288;·&#8288;건설자재부터 MRO 물품까지</h3><p>설비&#8288;·&#8288;건설 자재뿐 아니라 정비와 운영에 필요한 MRO 물품까지, 품목 선정과 단가계약으로 반복 발주를 간소화합니다.</p><div class="fl"><span>정비 대상 품목</span><span class="m">품목 선정 · 단가계약</span><span>반복 발주</span></div></div></li>
+      <li><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2F5BEA" stroke-width="2" aria-hidden="true"><path d="M3 3h18v18H3zM3 9h18M9 21V9"/></svg></span><div><h3>도면 한 장으로 구매요청까지</h3><p>PDF&#8288;·&#8288;DWG 도면에서 BOM 물량을 산출해, 구매요청서와 견적까지 빠르게 연결합니다.</p><div class="fl"><span>도면 (PDF · DWG)</span><span class="m">BOM 물량 산출</span><span>구매요청서와 견적</span></div></div></li>
     </ul>
   </div>
   <p class="note">확장 서비스의 적용 범위와 연동 방식은 별도 제안서로 안내합니다.</p>
@@ -447,7 +451,7 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
   <p class="kick">자료 다운로드</p><h2>검토에 필요한 자료를 받아보세요</h2>
   <p class="lead">사내 검토와 공유에 쓰실 수 있도록 PDF로 준비했습니다.</p>
   <div class="dl">
-    <div class="doccard"><span class="pdf">PDF</span><h3>자재톡 소개서</h3><p>서비스 개요, AI 기술, 구매사·공급사 이용 방식, 운영사를 담은 전체 소개서</p><a class="btn pri" href="files/jajaetalk-intro.pdf" download>소개서 다운로드</a></div>
+    <div class="doccard"><span class="pdf">PDF</span><h3>자재톡 소개서</h3><p>서비스 개요, AI 기술, 구매사&#8288;·&#8288;공급사 이용 방식, 운영사를 담은 전체 소개서</p><a class="btn pri" href="files/jajaetalk-intro.pdf" download>소개서 다운로드</a></div>
     <div class="doccard"><span class="pdf">PDF</span><h3>구매사 안내서</h3><p>쓰던 구매요청서로 추천견적까지. 구매 담당자의 세 단계와 거래 기록 안내</p><a class="btn pri" href="files/jajaetalk-buyer-guide.pdf" download>구매사 안내서 다운로드</a></div>
     <div class="doccard o"><span class="pdf">PDF</span><h3>공급사 안내서</h3><p>가진 견적서 양식 그대로, 품목별 합산 견적까지. 공급사 이용 안내</p><a class="btn or" href="files/jajaetalk-supplier-guide.pdf" download>공급사 안내서 다운로드</a></div>
   </div>
@@ -456,14 +460,14 @@ figcaption span{display:block;font-weight:500;color:var(--mute);font-size:13px}
 <style>
 .ct{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
 .ct .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.card2{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:20px 24px}
+.card2{display:grid;grid-template-columns:1fr;gap:16px;border:1px solid var(--line);border-radius:16px;padding:20px 24px}
 .info{margin:0}
 .info div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:11px 0}
 .info div+div{border-top:1px solid #EDF0F6}
-.info dt{color:var(--mute);font-size:14px}.info dd{margin:0;font-weight:700;overflow-wrap:anywhere}
-.qrs{display:flex;gap:12px}.qr{text-align:center;text-decoration:none}.qr img{width:112px;margin:0 auto 4px}.qr b{font-size:13px;color:var(--blue)}.qr.v b{color:var(--or)}
+.info dt{color:var(--mute);font-size:14px}.info dd{margin:0;font-weight:700;white-space:nowrap}
+.qrs{display:flex;gap:12px;padding-top:16px;border-top:1px solid #EDF0F6}.qr{text-align:center;text-decoration:none}.qr img{width:112px;margin:0 auto 4px}.qr b{font-size:13px;color:var(--blue)}.qr.v b{color:var(--or)}
 @media(max-width:900px){.ct{grid-template-columns:1fr}}
-@media(max-width:560px){.card2{grid-template-columns:1fr}.qrs{justify-content:center}}
+@media(max-width:560px){.qrs{justify-content:center}}
 </style>
 <section class="band" id="contact"><div class="wrap ct">
   <div><p class="kick">도입 · 연동 문의</p><h2>귀사의 조달 환경에 맞춘 도입 방안을 안내합니다</h2>
